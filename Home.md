@@ -10,7 +10,10 @@ LeeZH for the initial project, which was importantly modified since then - https
 
 This project aims at providing a tool helping the creation of advanced trees defining the behaviour of NPC in adventure games (Point'n'click style) or RPGs. 
 
-A dialog tree produced by this tool will be output as a Resource file (JSON). Then a given script will have to be attached to every NPC node in Godot Engine, and take as parameter the corresponding Resource file. This way, the user only has to create his Dialog Tree, attach it, and watch.
+Two ways using this tool:
+- Add the provided [[TreeNode custom node]] as a child of your target node: selecting this specific node opens a GraphEditor allowing tree building. You are then able to call this node's functions using get_node() in your target node's script.
+
+- Either export the tree to a JSON file and use this file as an input by script. You can parse the JSON file yourself and manage it the way you like.
 
 ##Features
 
@@ -21,15 +24,8 @@ This tool was developed after observing old LucasArts dialog systems in-game, an
 - Simple tests
 - Animations during and between sayings
 - Looping/Recurring sayings
-- Replacement sayings (example : https://www.youtube.com/watch?v=v8eNzUtCVlY&t=1116s at 18:36)
+- Replacement sayings (example : https://www.youtube.com/watch?v=v8eNzUtCVlY&t=1116s at 18:36: all choices lead to the same line being actually said)
 
 ##Future
 
-The same style of Tree creation will be used to create scenario, use of objects with others, etc.
-
-
-
-
-
-
-
+This plugin can also be used to create scenarios, objects logic, or even as a basis for interactive fictions games (such as [Lifeline](http://www.bigfishgames.com/daily/3mingames/lifeline/) for example).
