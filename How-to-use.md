@@ -18,7 +18,3 @@ A Tree must begin with a start node. You can set a name in the start node to dif
 - [[Loop node]]
 
 No need to end a tree with a specific node. The tree parsing function will automatically detect the reach of the end.
-
-### General notes
-
-The (H) button present on some nodes allow the hiding of their sub-parts, in order to save some screen space.
