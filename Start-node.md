@@ -1,0 +1,1 @@
+The start node is the mandatory node for starting a dialog tree. It features a label that can be used by [[Jump nodes|Jump node]] to access this node quickly.
