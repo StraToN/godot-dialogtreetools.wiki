@@ -1,5 +1,7 @@
 # godot-dialogtreetools
 
+ [[>>>> HOW TO USE <<<<|How to use]]
+
 Tool for creating dialog trees for Adventure or RPG games in the form of a Graph.
 Made using Godot Engine.
 
