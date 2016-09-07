@@ -13,7 +13,7 @@ LeeZH for the initial project, which was importantly modified since then - https
 This project aims at providing a tool helping the creation of advanced trees defining the behaviour of NPC in adventure games (Point'n'click style) or RPGs. 
 
 Two ways using this tool:
-- Add the provided [[TreeNode custom node]] as a child of your target node: selecting this specific node opens a GraphEditor allowing tree building. You are then able to call this node's functions using get_node() in your target node's script.
+- Add the provided [[TreeNode custom node|TreeNode node]] as a child of your target node: selecting this specific node opens a GraphEditor allowing tree building. You are then able to call this node's functions using get_node() in your target node's script.
 
 - Either export the tree to a JSON file and use this file as an input by script. You can parse the JSON file yourself and manage it the way you like.
 
