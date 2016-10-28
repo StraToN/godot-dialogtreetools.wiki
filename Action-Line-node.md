@@ -2,7 +2,8 @@ This node is the most important. It is used to define actual lines of dialog and
 
 ## Blocks
 
-You can add as many "blocks" as you want in this node using a ``+`` button.  
+You can add as many "blocks" as you want in this node using a ``+`` button. Two following blocks inside a node are actually managed as if they were 2 nodes linked together. This is a shortcut to avoid bloated (thus larger and heavier) trees.
+ 
 You can remove a block by clicking its ``-`` button.
 If their number grows too big, you can hide each block by clicking the according ``H`` button.  
 
