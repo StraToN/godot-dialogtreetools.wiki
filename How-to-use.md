@@ -1,6 +1,6 @@
 ## Installation
 
-This project is a plugin for Godot Engine. To install it, you need to open the project which will make use of this plugin and paste the ``assets`` folder into your project's root folder (the one that contains the ``engine.xml`` file).
+This project is a plugin for Godot Engine. To install it, you need to open the project which will make use of this plugin and paste the ``addons`` folder into your project's root folder (the one that contains the ``plugin.cfg`` file).
 
 Then, in Godot open your Project properties and enable the plugin in the list. Refer to the [official documentation](http://docs.godotengine.org/en/latest/tutorials/making_plugins.html#checking-the-results) for other questions.
 
