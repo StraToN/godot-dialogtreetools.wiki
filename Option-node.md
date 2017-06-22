@@ -4,11 +4,11 @@ This node defines a list of dialog options that the player has to choose in orde
 
 You can add as many "blocks" as you want in this node using a ``+`` button.  
 You can remove a block by clicking its ``-`` button.  
-If their number grows too big, you can hide each block by clicking the according H button. 
+If their number grows too big, you can hide each block by clicking the according `H` button. 
 
 ## Option block
 
-An option is defined by its label. This label will be displayed "as is" to the player for him to choose. If this option is chosen by the player, the exact same line will be said by the actor.
+An option is defined by its label. If this option is chosen by the player, the exact same line will be said by the actor.
 
 ### Not said options
 
