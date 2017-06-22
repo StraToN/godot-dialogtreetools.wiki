@@ -11,12 +11,15 @@ Made using Godot Engine.
 
 ## Objectives
 
-This project aims at providing a tool helping the creation of advanced trees defining the behaviour of NPC in adventure games (Point'n'click style) or RPGs. 
+This project aims at providing a tool helping the creation of advanced trees defining the behaviour of NPC in adventure games (Point'n'click style) or RPGs.
 
-Two ways using this tool:
-- Add the provided [[TreeNode custom node|TreeNode node]] as a child of your target node: selecting this specific node opens a GraphEditor allowing tree building. You are then able to call this node's functions using get_node() in your target node's script.
+GraphNodes provided by this tool may or may not respond to every use case. You are then required to modify existing nodes, or add new ones.
 
-- Either export the tree to a JSON file and use this file as an input by script. You can parse the JSON file yourself and manage it the way you like.
+Basic usage: add the provided [[TreeNode custom node|TreeNode node]] as a child of your target node: after creating a Resource (attach TreeNodeResource.gd file), selecting this specific node opens a GraphEditor allowing tree building. 
+
+You have then 2 solutions for parsing:
+- Either call this TreeNode's functions using get_node() in your target node's script.
+- Or Export the tree to a JSON file and use this file that you can parse yourself and manage the way you like.
 
 ## Features
 
