@@ -1,14 +1,15 @@
 # godot-dialogtreetools
 
- [[>>>> HOW TO USE <<<<|How to use]]
+![Preview](https://github.com/StraToN/godot-dialogtreetools/blob/master/addons/tree-tools/docs/dialogtreetools.png)
 
 Tool for creating dialog trees for Adventure or RPG games in the form of a Graph.
 Made using Godot Engine.
 
-##Thanks
-LeeZH for the initial project, which was importantly modified since then - https://github.com/leezh/gdscript-dialogue
+## Documentation
 
-##Objectives
+[[>>>> HOW TO USE <<<<|How to use]]
+
+## Objectives
 
 This project aims at providing a tool helping the creation of advanced trees defining the behaviour of NPC in adventure games (Point'n'click style) or RPGs. 
 
@@ -17,7 +18,7 @@ Two ways using this tool:
 
 - Either export the tree to a JSON file and use this file as an input by script. You can parse the JSON file yourself and manage it the way you like.
 
-##Features
+## Features
 
 This tool was developed after observing old LucasArts dialog systems in-game, and aims at reproducing it. Thus, it features:
 - NPC sayings (one NPC or more in one Dialog Tree)
@@ -28,6 +29,10 @@ This tool was developed after observing old LucasArts dialog systems in-game, an
 - Looping/Recurring sayings
 - Replacement sayings (example : https://www.youtube.com/watch?v=v8eNzUtCVlY&t=1116s at 18:36: all choices lead to the same line being actually said)
 
-##Future
+## Future
 
 This plugin can also be used to create scenarios, objects logic, or even as a basis for interactive fictions games (such as [Lifeline](http://www.bigfishgames.com/daily/3mingames/lifeline/) for example).
+
+## Thanks
+LeeZH for the initial project, which was importantly modified since then - https://github.com/leezh/gdscript-dialogue
+
