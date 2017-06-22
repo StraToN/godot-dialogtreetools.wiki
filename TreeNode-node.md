@@ -10,12 +10,16 @@ A TreeNode alone is useless: it needs a specific Resource to get its data from. 
 
 ![My Unicorn](https://github.com/unicorn.png).
 
-Note: as of Godot Engine 2.1, it is not possible to select a custom resource in this combobox, so you have to create a Resource, clic the > button next to it, and attach the addons/tree-tools/TreeNode/TreeNodeResource.gd script to it. It is then considered as a TreeNodeResource. You can also link an existing TreeNodeResource *.tres file instead.
+Note: as of Godot Engine 2.1, it is not possible to select a custom resource in this combobox, so you have to create a Resource, clic the > button next to it, and attach the `res://addons/tree-tools/TreeNode/TreeNodeResource.gd` script to it. It is then considered as a TreeNodeResource. You can also link an existing TreeNodeResource *.tres file instead.
 
 When the TreeNode has a TreeNodeResource attached, you can start building your dialog tree by selecting it in the scene tree.
 
 ## Execution
 
-You can connect your game dialog system to a TreeNode by connecting it to the execute() function of the TreeNode.
+You can connect your game dialog system to a TreeNode by connecting it to the advance_state*() functions of the TreeNode.
 
-More documentation is to come on this part as it is not fully designed yet.
+### advance_state()
+This method advances the current state of execution of the dialog tree by stepping forward to the next(s) step(s). There can be one or more nexts steps, so this method returns a list of next steps.
+
+### advance_state_option(option_node_id, option_block_id)
+Same as `advance_state()` but takes in parameter an Option node ID and the block ID within this node chosen to advance to next(s) step(s). 
